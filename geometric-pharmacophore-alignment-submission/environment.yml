@@ -1,0 +1,8 @@
+name: geometric-pharmacophore-alignment
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy>=1.26
+  - rdkit>=2024.03
+  - pytest>=8

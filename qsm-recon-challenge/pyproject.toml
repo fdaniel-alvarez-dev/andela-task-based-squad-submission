@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qsm-recon-challenge"
+version = "1.0.0"
+description = "Pure-Python QSM reconstruction solver for the qsm-recon-challenge."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy",
+  "scipy",
+  "nibabel",
+  "scikit-image",
+]
+
+[tool.setuptools]
+package-dir = {"" = "solution"}
+
+[tool.setuptools.packages.find]
+where = ["solution"]
